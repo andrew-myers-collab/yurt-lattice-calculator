@@ -1,0 +1,8 @@
+{
+  "name": "yurt-lattice-calculator",
+  "version": "1.0.0",
+  "description": "Planning aid for lattice-wall (yurt or ger) geometry, cut list, pins, and folded size.",
+  "license": "MIT",
+  "author": "Andrew Myers",
+  "scripts": { "test": "node --test", "demo": "node demo.js" }
+}
